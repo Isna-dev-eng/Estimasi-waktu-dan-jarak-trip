@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jelajah Yogyakarta: Dari Malioboro</title>
+    <style>
+        /* CSS Dasar untuk Tampilan */
+        body { font-family: 'Arial', sans-serif; margin: 0; padding: 0; background-color: #f4f4f4; color: #333; }
+        header { background-color: #8B0000; color: white; padding: 20px; text-align: center; }
+        
+        /* 1. CSS Navigasi Sticky */
+        nav { 
+            background-color: #333; 
+            position: sticky; 
+            top: 0; 
+            z-index: 1000;
+            text-align: center;
+            padding: 10px 0;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 0 15px;
+            font-weight: bold;
+            display: inline-block;
+        }
+        nav a:hover {
+            color: #FFD700; /* Warna Emas untuk hover */
+        }
+        
+        /* CSS Konten */
+        .container { width: 90%; margin: 20px auto; max-width: 1200px; }
+        h2 { border-bottom: 2px solid #8B0000; padding-bottom: 5px; color: #8B0000; margin-top: 30px; }
+        .section-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+            gap: 20px; 
+            margin-bottom: 40px; 
+        }
+        .card { 
+            background-color: white; 
+            padding: 20px; 
+            border-radius: 8px; 
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+            transition: transform 0.3s; 
+        }
+        .card:hover { transform: translateY(-5px); }
+        .card h3 { color: #8B0000; margin-top: 0; }
+        .card a { 
+            color: white; /* Diubah agar lebih menonjol */
+            background-color: #1E90FF; /* Tombol Biru */
+            padding: 8px 15px;
+            border-radius: 4px;
+            text-decoration: none; 
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 15px;
+        }
+        .card a:hover { text-decoration: none; background-color: #007bff; }
+        .distance-info { font-size: 1.1em; font-weight: bold; color: #3CB371; margin-top: 10px; }
+        
+        /* 2. CSS Responsif (Media Query) */
+        @media (max-width: 600px) {
+            /* Di layar kecil, card akan menjadi satu kolom penuh */
+            .section-grid {
+                grid-template-columns: 1fr;
+            }
+            /* Navigasi diubah menjadi blok vertikal */
+            nav a {
+                display: block;
+                padding: 5px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>📍 Jelajah Yogyakarta: Semua Berawal dari Malioboro</h1>
+        <p>Temukan jarak dan rute terbaik ke destinasi Kuliner, Kafe, dan Wisata favorit dari jantung kota, Malioboro!</p>
+    </header>
+    
+    <nav>
+        <a href="#kuliner">🍽️ Kuliner</a>
+        <a href="#kafe">☕ Kafe & Dessert</a>
+        <a href="#wisata">🏞️ Wisata</a>
+    </nav>
+
+    <div class="container">
+
+        <h2 id="kuliner">🍽️ Kuliner Legendaris & Hits</h2>
+        <div class="section-grid">
+
+            <div class="card">
+                <h3>Bakso Durian Goda</h3>
+                <p>Bakso unik dengan cita rasa durian. Wajib coba!</p>
+                <p class="distance-info">Jarak dari Malioboro: **± 7,5 km** (± 25-30 menit)</p>
+                <a href="https://maps.app.goo.gl/pFwmzG1dSrvrLdbY6?g_st=aw" target="_blank">Lihat di Peta & Rute</a>
+            </div>
+
+            <div class="card">
+                <h3>Gudeg Mbok Lindu</h3>
+                <p>Gudeg legendaris dengan resep turun temurun. Autentik Jogja!</p>
+                <p class="distance-info">Jarak dari Malioboro: **± 1,5 km** (± 5-10 menit)</p>
+                <a href="https://maps.app.goo.gl/z663DkdaqUJHYhRJ7" target="_blank">Lihat di Peta & Rute</a>
+            </div>
+
+            <div class="card">
+                <h3>Ayam Pedas Artomoro</h3>
+                <p>Untuk penggemar pedas, sajian ayam pedas yang menggugah selera.</p>
+                <p class="distance-info">Jarak dari Malioboro: **± 4,0 km** (± 15-20 menit)</p>
+                <a href="https://maps.app.goo.gl/c447AHP56zBKoHWm7" target="_blank">Lihat di Peta & Rute</a>
+            </div>
+            
+        </div>
+        
+        <h2 id="kafe">☕ Kafe & Dessert Asik</h2>
+        <div class="section-grid">
+
+            <div class="card">
+                <h3>Tempo Gelato</h3>
+                <p>Gelato populer dengan berbagai pilihan rasa unik.</p>
+                <p class="distance-info">Jarak dari Malioboro: **± 2,5 km** (± 10-15 menit)</p>
+                <a href="https://maps.app.goo.gl/7ijS6aYT7S8BCJjV7" target="_blank">Lihat di Peta & Rute</a>
+            </div>
+
+            <div class="card">
+                <h3>Space Roastery</h3>
+                <p>Surga bagi pecinta kopi, dengan *roasting* biji kopi yang berkualitas.</p>
+                <p class="distance-info">Jarak dari Malioboro: **± 6,0 km** (± 20-25 menit)</p>
+                <a href="https://share.google/jiY1eWC9nF9ES1xM4" target="_blank">Lihat di Peta & Rute</a>
+            </div>
+
+            <div class="card">
+                <h3>Couvee</h3>
+                <p>Kafe dengan suasana nyaman dan minuman kopi yang kekinian.</p>
+                <p class="distance-info">Jarak dari Malioboro: **± 3,5 km** (± 15-20 menit)</p>
+                <a href="https://share.google/IKDebd9Pqq2UH27R8" target="_blank">Lihat di Peta & Rute</a>
+            </div>
+
+            <div class="card">
+                <h3>Kopi Cosan</h3>
+                <p>Tempat *ngopi* santai dengan hidangan pelengkap yang lezat.</p>
+                <p class="distance-info">Jarak dari Malioboro: **± 5,5 km** (± 20-25 menit)</p>
+                <a href="https://share.google/6Cvl81mOowPVaZSHH" target="_blank">Lihat di Peta & Rute</a>
+            </div>
+            
+            <div class="card">
+                <h3>Kafe Dekat Malioboro</h3>
+                <p>Kafe/tempat dessert yang lokasinya dekat dengan Malioboro.</p>
+                <p class="distance-info">Jarak dari Malioboro: **± 1,2 km** (± 5 menit)</p>
+                <a href="https://maps.app.goo.gl/HRA6ZrKWTyDYPsu5A?g_st=aw" target="_blank">Lihat di Peta & Rute</a>
+            </div>
+
+        </div>
+
+        <h2 id="wisata">🏞️ Destinasi Wisata Alam & Sejarah</h2>
+        <div class="section-grid">
+            
+            <div class="card">
+                <h3>Prambanan</h3>
+                <p>Kompleks candi Hindu terbesar di Indonesia, warisan sejarah yang megah.</p>
+                <p class="distance-info">Jarak dari Malioboro: **± 17 km** (± 30-40 menit)</p>
+                <a href="https://www.google.com/maps/search/Candi+Prambanan" target="_blank">Cari Rute (Google Maps)</a>
+            </div>
+
+            <div class="card">
+                <h3>Segara by Innesya</h3>
+                <p>Tempat istirahat atau kuliner dengan suasana tepi pantai/laut yang tenang.</p>
+                <p class="distance-info">Jarak dari Malioboro: **± 60 km** (± 1,5 - 2 jam)</p>
+                <a href="https://www.google.com/maps/search/Segara+by+Innesya" target="_blank">Cari Rute (Google Maps)</a>
+            </div>
+
+            <div class="card">
+                <h3>Hutan Pinus Mangunan</h3>
+                <p>Kawasan hutan pinus yang populer untuk spot foto dengan udara sejuk.</p>
+                <p class="distance-info">Jarak dari Malioboro: **± 23 km** (± 1 jam - 1 jam 15 menit)</p>
+                <a href="https://www.google.com/maps/search/Hutan+Pinus+Mangunan" target="_blank">Cari Rute (Google Maps)</a>
+            </div>
+
+            <div class="card">
+                <h3>Bukit Pengilon</h3>
+                <p>Pemandangan perbukitan yang indah, cocok untuk menikmati *sunrise* atau *sunset*.</p>
+                <p class="distance-info">Jarak dari Malioboro: **± 75 km** (± 2 - 2,5 jam)</p>
+                <a href="https://www.google.com/maps/search/Bukit+Pengilon" target="_blank">Cari Rute (Google Maps)</a>
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p style="text-align: center; padding: 10px; background-color: #333; color: white;">© 2025 Jelajah Yogyakarta. Data Jarak adalah Estimasi.</p>
+    </footer>
+
+</body>
+</html>
